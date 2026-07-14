@@ -1,7 +1,5 @@
 # Anjali Kumari Rauniyar - Developer Portfolio
 
-![Portfolio Banner](./public/images/image.jpeg)
-
 Welcome to the official repository for my personal developer portfolio! This project serves as a digital resume, a project showcase, and a sandbox for my frontend development skills. It is designed to be highly interactive, modern, and reflective of my passion for creating exceptional digital experiences.
 
 ---
